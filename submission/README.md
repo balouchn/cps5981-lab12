@@ -1,12 +1,15 @@
-# Trusted Release Package (Lab 12, 20 points)
+# Trusted Release Package - CPS 5981 Lab 12
 
-Put these here through a pull request:
+Repository: https://github.com/balouchn/cps5981-lab12  
+Live production: https://balouchn.github.io/cps5981-lab12/
 
-| Path | What it holds |
+| Path | Evidence |
 |---|---|
-| `secret-controls/` | evidence that secret scanning and push protection are enabled; the gitleaks finding before and after; how the token was externalized, scoped, rotated and revoked |
-| `artifact-hash.txt` | the SHA-256 of the released artifact (from the release) |
-| `release-sbom.json` | the SBOM from the same build, bound to that hash (from the release) |
-| `provenance/` | the passing verification and the two failing ones (from the provenance-check run) |
-| `post-deploy.md` | what you checked after deploying, and the result (from the deploy run) |
-| `pipeline-run.md` | the run IDs: A, H, B, P, C |
+| `secret-controls/` | GitHub secret protection configuration, actual gitleaks PASS/FAIL runs, revocation and rotation record |
+| `artifact-hash.txt` | SHA-256 of the immutable `v1.0.0` release artifact |
+| `release-sbom.json` | CycloneDX SBOM generated from the exact release artifact and bound to its digest |
+| `cougar-advising.tar.gz` | Copy of the released artifact used for verification |
+| `provenance/` | PASS verification, tamper FAIL, wrong-builder FAIL, JSON output, and attestation bundle |
+| `post-deploy.md` | Actual post-deployment digest, file, tarball, provenance, and result checks |
+| `pipeline-run.md` | Actual run IDs and URLs for Runs A, H, B, P, and C |
+| `independent-vv/` | Independent verification and validation evidence |
