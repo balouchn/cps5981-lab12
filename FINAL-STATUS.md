@@ -11,6 +11,7 @@ https://balouchn.github.io/cps5981-lab12/
 ## Completed assignment requirements
 
 - Public template repository created from `kennethmelie/cps5981-lab12-template`.
+- Release immutability enabled in repository settings.
 - GitHub Actions and GitHub Pages configured.
 - Secret Protection and push protection enabled.
 - Gitleaks fail and pass evidence preserved.
