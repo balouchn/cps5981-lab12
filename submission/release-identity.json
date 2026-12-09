@@ -1,0 +1,11 @@
+{
+  "artifact": "cougar-advising.tar.gz",
+  "version": "v1.0.0",
+  "sha256": "79f1fe011e836a7ff478ecb9f11c7d23aff2a6d96dfd19aa20ce0a6e3fb2fdc4",
+  "source_commit": "b4d0e40758af3fc9446e719697acd781622dabba",
+  "source_repository": "balouchn/cps5981-lab12",
+  "build_run": "https://github.com/balouchn/cps5981-lab12/actions/runs/48426101961/attempts/1",
+  "builder": "balouchn/cps5981-lab12/.github/workflows/release.yml@refs/heads/main",
+  "runner": "Linux/X64 ubuntu26 20261129.15.1",
+  "built_at": "2026-12-09T23:00:34Z"
+}
